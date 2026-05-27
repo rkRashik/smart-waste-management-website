@@ -1,41 +1,68 @@
+﻿# Smart Waste Management Website
 
-# Smart Waste Management System
+Academic software engineering project for a Smart Waste Management web application.
 
-A web-based Smart Waste Management System that enhances waste collection and disposal using IoT and data analytics. The system optimizes collection routes, tracks waste levels, and encourages user participation for a more sustainable waste management solution.
+## Overview
 
-## Features
-- Real-time monitoring of waste levels
-- Optimized waste collection routes
-- User engagement through a leaderboard
+This project is a PHP/MySQL web application designed to support waste collection workflows, user engagement, and admin-side request management. It was developed for CSE327 at North South University in Summer 2024.
 
-## Technologies Used
-- **Frontend**: HTML, CSS, JavaScript
-- **Backend**: PHP
-- **Database**: MySQL
-- **Server**: Apache (via XAMPP)
+The system includes user-facing modules for registration, login, waste pickup requests, notifications, feedback, sorting guidelines, subscriptions, and leaderboard/rewards features. It also includes admin-side modules for managing pickup requests, schedules, notifications, feedback, and leaderboard records.
 
-## Setup Instructions
+## Tech Stack
 
-1. **Install XAMPP**  
-   Download and install **XAMPP** from [here](https://www.apachefriends.org/index.html).
+- PHP
+- MySQL / MariaDB
+- HTML
+- CSS
+- JavaScript
+- XAMPP / Apache for local development
+- phpMyAdmin for database import and management
 
-2. **Set Up the Project**  
-   Move the project folder to the **htdocs** directory in XAMPP:
-   ```bash
-   C:\xampp\htdocs\smart_waste_management\
-   ```
+## Key Features
 
-3. **Create the Database**  
-   - Open **phpMyAdmin** via [http://localhost/phpmyadmin/](http://localhost/phpmyadmin/).
-   - Create a database named `smart_waste_management` and import the SQL file.
+### User Features
 
-4. **Configure Database Connection**  
-   - Open `db.php` and update the database connection details.
+- User registration and login
+- Waste pickup / special pickup request
+- Waste sorting guide
+- Smart notifications
+- Feedback submission
+- Subscription plans
+- Rewards / leaderboard program
 
-5. **Start Apache and MySQL**  
-   - Open the **XAMPP Control Panel** and start both **Apache** and **MySQL**.
+### Admin Features
 
-6. **Access the Project**  
-   - Open your browser and go to [http://localhost/smart_waste_management/index.php](http://localhost/smart_waste_management/index.php).
+- Admin login/register
+- Dashboard overview
+- Pickup request management
+- Schedule management
+- Notification management
+- Feedback review
+- Leaderboard management
 
+## Local Setup
 
+1. Install XAMPP.
+2. Start Apache and MySQL from the XAMPP Control Panel.
+3. Open phpMyAdmin.
+4. Create a database named smart_waste_management.
+5. Import smart_waste_management.sql.
+6. Update database credentials in db.php and user/db.php if needed.
+7. Open the site locally through Apache.
+
+## Report
+
+The academic report is stored in:
+
+eports/final-report.pdf
+
+## Portfolio Notes
+
+Safe portfolio wording:
+
+- Academic software engineering project
+- PHP/MySQL web application
+- Waste pickup request, notification, feedback, leaderboard, and admin management modules
+- Built and tested locally using XAMPP
+
+Avoid claiming real IoT hardware deployment, real municipal deployment, or real production users unless verified separately.

@@ -1,0 +1,32 @@
+﻿# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment / local config
+.env
+*.local
+
+# PHP / dependency folders
+vendor/
+
+# Logs / cache
+*.log
+cache/
+tmp/
+
+# Build / generated files
+dist/
+build/
+
+# Database backups and dumps except curated schema dump
+*.sql.gz
+*.bak
+*.backup
+
+# Keep the main schema dump tracked
+!smart_waste_management.sql
+
+# Uploaded/generated user files
+uploads/
